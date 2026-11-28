@@ -1,0 +1,3 @@
+fold,backbone,set,units_alive,labels_used_train,labels_used_val,max_train_auc,n_holds_up,max_val_auc,ctrl_n_holds_up_mean,ctrl_n_holds_up_p95,ctrl_n_holds_up_max,ctrl_max_val_auc_p95,clsshuf_n_holds_up_mean,clsshuf_n_holds_up_p95,clsshuf_n_holds_up_max
+r0f1,classifier,full,512,23,10,0.8114241001564946,10,0.78625,0.74,2.0,4,0.7699242424242423,2.125,5.0,10
+r0f1,classifier,grouped,512,12,5,0.8114241001564946,12,0.81,1.43,4.0,6,0.8031818181818181,4.13,9.0,15

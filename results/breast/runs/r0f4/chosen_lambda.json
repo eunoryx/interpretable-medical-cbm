@@ -1,0 +1,9 @@
+{
+  "lam": 0.1,
+  "rule": "max inner-val score (0.5*(dx bal_acc + mean concept bal_acc)) at the picked epoch",
+  "scores": {
+    "0.1": 0.7155017686601681,
+    "1.0": 0.6995211189430632,
+    "10.0": 0.7065061739444227
+  }
+}

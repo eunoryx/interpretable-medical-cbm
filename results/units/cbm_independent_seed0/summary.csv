@@ -1,0 +1,3 @@
+run,set,labels_used_train,units_alive,max_train_auc,n_train_auc>=0.7,n_val_auc>=0.7 (holds up),max_val_auc,ctrl_max_train_auc_mean,ctrl_max_train_auc_p95,ctrl_max_train_auc_max,ctrl_n_train>=0.7_mean,ctrl_n_holds_up_mean,ctrl_n_holds_up_p95,ctrl_n_holds_up_max,ctrl_max_val_auc_p95
+"CBM independent_seed0, train+aug30+HAM10000",full,23,512,0.8395677472984207,38,11,0.7381611741899751,0.7408746950893342,0.7837235031826091,0.8258520365752285,4.23,0.235,1.0,3,0.732419028340081
+"CBM independent_seed0, train+aug30+HAM10000",grouped,7,512,0.7463924101092243,7,8,0.7665644171779141,0.609570823837144,0.6304690658998123,0.6548991354466859,0.0,0.0,0.0,0,0.6487248096307635

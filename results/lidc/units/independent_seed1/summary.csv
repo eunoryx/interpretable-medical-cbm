@@ -1,0 +1,3 @@
+backbone,set,units_alive,n_holds_up,max_val_auc,ctrl_n_holds_up_mean,ctrl_n_holds_up_p95,ctrl_max_val_auc_p95,clsshuf_n_holds_up_mean,clsshuf_n_holds_up_p95
+independent_seed1,full,4096,17,0.8774233896185115,0.0,0.0,0.6538461538461539,0.005,0.0
+independent_seed1,grouped,4096,17,0.8774233896185115,0.02,0.0,0.6742338961851156,0.04,0.0

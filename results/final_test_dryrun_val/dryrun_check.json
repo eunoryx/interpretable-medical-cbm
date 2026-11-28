@@ -1,0 +1,43 @@
+{
+ "rows_compared": 113,
+ "max_abs_diff": {
+  "dx_bal_acc": 5.551115123125783e-17,
+  "dx_acc": 0.0,
+  "dx_auc": 0.00022308131787662777,
+  "c_pigment_network": 0.0,
+  "c_streaks": 0.0,
+  "c_pigmentation": 5.551115123125783e-17,
+  "c_regression_structures": 8.326672684688674e-17,
+  "c_dots_and_globules": 5.551115123125783e-17,
+  "c_blue_whitish_veil": 0.0,
+  "c_vascular_structures": 8.326672684688674e-17,
+  "c_subtlety": 0.0,
+  "c_calcification": 0.0,
+  "c_sphericity": 0.0,
+  "c_margin": 0.0,
+  "c_lobulation": 0.0,
+  "c_spiculation": 0.0,
+  "c_texture": 0.0,
+  "dice_centre": 0.0,
+  "recall_benign": 0.0,
+  "recall_malignant": 0.0,
+  "c_shape": 0.0,
+  "c_margin_circumscribed": 0.0,
+  "c_margin_indistinct": 0.0,
+  "c_margin_angular": 0.0,
+  "c_margin_microlobulated": 0.0,
+  "c_margin_spiculated": 0.0,
+  "c_echogenicity": 0.0,
+  "c_posterior_shadowing": 0.0,
+  "c_posterior_enhancement": 0.0,
+  "c_halo": 0.0,
+  "c_skin_thickening": 0.0
+ },
+ "worst_rows": {
+  "dx_auc": [
+   "derm7pt",
+   "independent",
+   "1"
+  ]
+ }
+}

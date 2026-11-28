@@ -1,0 +1,29 @@
+concept,primary,method,val_bal_acc_mean,val_bal_acc_sd,gain_vs_joint_mean,seeds_better,improves (3/3 and >= 0.02)
+lobulation,True,A1 shape features (reader outlines),0.626261568011175,0.0,0.059202995557107584,3.0,True
+lobulation,True,A2 joint-CBM features,0.5519507983625322,0.02753913474599415,-0.015107774091535187,0.0,False
+lobulation,True,A3 joint-CBM features + shape,0.5753215761597114,0.016252476045347942,0.008263003705643849,3.0,False
+lobulation,True,main joint CBM head,0.5670585724540674,0.016000742364197594,0.0,,
+margin,True,A1 shape features (reader outlines),0.49654498044328554,0.0,-0.04743444879038098,0.0,False
+margin,True,A2 joint-CBM features,0.564017094017094,0.029877820495579042,0.020037664783427462,2.0,False
+margin,True,A3 joint-CBM features + shape,0.5739403158047226,0.025052587028436116,0.02996088657105604,2.0,False
+margin,True,main joint CBM head,0.5439794292336665,0.012538603376981478,0.0,,
+sphericity,True,A1 shape features (reader outlines),0.6934815387296464,0.0,0.2469054420273932,3.0,True
+sphericity,True,A2 joint-CBM features,0.4056327142954561,0.03281267406042577,-0.04094338240679705,0.0,False
+sphericity,True,A3 joint-CBM features + shape,0.4989695330317702,0.06536715541344011,0.05239343632951702,3.0,True
+sphericity,True,main joint CBM head,0.4465760967022532,0.018042416864961663,0.0,,
+spiculation,True,A1 shape features (reader outlines),0.5605472958414136,0.0,-0.05711771888242467,0.0,False
+spiculation,True,A2 joint-CBM features,0.5755045607986785,0.031190577267065377,-0.0421604539251598,0.0,False
+spiculation,True,A3 joint-CBM features + shape,0.587229763700352,0.042625533640592635,-0.03043525102348632,1.0,False
+spiculation,True,main joint CBM head,0.6176650147238383,0.011398631235437745,0.0,,
+calcification,False,A1 shape features (reader outlines),0.6185115697310819,0.0,-0.3355222013758599,0.0,False
+calcification,False,A2 joint-CBM features,0.9466333124869711,0.04259129155270671,-0.007400458619970814,0.0,False
+calcification,False,A3 joint-CBM features + shape,0.9392328538670003,0.031593588839332276,-0.014800917239941591,1.0,False
+calcification,False,main joint CBM head,0.9540337711069418,0.03346279480092993,0.0,,
+subtlety,False,A1 shape features (reader outlines),0.5267507002801121,0.0,-0.03781512605042011,0.0,False
+subtlety,False,A2 joint-CBM features,0.5655306567071273,0.057905902960254406,0.0009648303765951161,1.0,False
+subtlety,False,A3 joint-CBM features + shape,0.5751478369125428,0.05365119366234552,0.010582010582010581,1.0,False
+subtlety,False,main joint CBM head,0.5645658263305321,0.024756307873781344,0.0,,
+texture,False,A1 shape features (reader outlines),0.7100840336134454,0.0,-0.09943977591036408,0.0,False
+texture,False,A2 joint-CBM features,0.8207282913165267,0.009703365868733172,0.011204481792717083,2.0,False
+texture,False,A3 joint-CBM features + shape,0.8221288515406163,0.008746495796076156,0.012605042016806714,2.0,False
+texture,False,main joint CBM head,0.8095238095238094,0.018946427532869292,0.0,,

@@ -1,0 +1,3 @@
+2026-11-28 20:44:49 test split READ STARTED (crash_rerun=False); freeze 2026-11-28 20:44:29
+2026-11-28 20:46:27 test split READ FINISHED; scores in results/final_test/scores_test.csv
+2026-11-28 20:47:24 test files set read-only; config FINAL_TEST['test_split_read'] recorded

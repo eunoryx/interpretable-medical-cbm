@@ -1,0 +1,182 @@
+{
+  "judgements": {
+    "V1": {
+      "variant": "V1",
+      "concepts": {
+        "subtlety": {
+          "gain_mean": 0.01985683162153773,
+          "seeds_better": 2,
+          "improves": false
+        },
+        "calcification": {
+          "gain_mean": 0.02501563477173241,
+          "seeds_better": 3,
+          "improves": false
+        },
+        "sphericity": {
+          "gain_mean": 0.021471850319621566,
+          "seeds_better": 2,
+          "improves": false
+        },
+        "margin": {
+          "gain_mean": -0.02026510212950894,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "lobulation": {
+          "gain_mean": -0.026418718351667425,
+          "seeds_better": 1,
+          "improves": false
+        },
+        "spiculation": {
+          "gain_mean": -0.056381526969762175,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "texture": {
+          "gain_mean": -0.03081232492997188,
+          "seeds_better": 1,
+          "improves": false
+        }
+      },
+      "n_weak_improved": 0,
+      "dx_drop": 0.01769005847953231,
+      "success": false
+    },
+    "V2": {
+      "variant": "V2",
+      "concepts": {
+        "subtlety": {
+          "gain_mean": 0.012044817927171048,
+          "seeds_better": 2,
+          "improves": false
+        },
+        "calcification": {
+          "gain_mean": 0.02835105274129679,
+          "seeds_better": 3,
+          "improves": false
+        },
+        "sphericity": {
+          "gain_mean": 0.034936113573624084,
+          "seeds_better": 3,
+          "improves": true
+        },
+        "margin": {
+          "gain_mean": -0.022826307402578627,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "lobulation": {
+          "gain_mean": -0.0351648138447509,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "spiculation": {
+          "gain_mean": -0.024437980320333286,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "texture": {
+          "gain_mean": -0.03361344537815125,
+          "seeds_better": 0,
+          "improves": false
+        }
+      },
+      "n_weak_improved": 1,
+      "dx_drop": 0.021929824561403577,
+      "success": false
+    },
+    "V3": {
+      "variant": "V3",
+      "concepts": {
+        "subtlety": {
+          "gain_mean": 0.0004979769685652391,
+          "seeds_better": 2,
+          "improves": false
+        },
+        "calcification": {
+          "gain_mean": 0.005420054200542146,
+          "seeds_better": 1,
+          "improves": false
+        },
+        "sphericity": {
+          "gain_mean": -0.04412949534900762,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "margin": {
+          "gain_mean": 0.0010097059249601914,
+          "seeds_better": 2,
+          "improves": false
+        },
+        "lobulation": {
+          "gain_mean": -0.02008808179578203,
+          "seeds_better": 1,
+          "improves": false
+        },
+        "spiculation": {
+          "gain_mean": -0.018979386626445383,
+          "seeds_better": 1,
+          "improves": false
+        },
+        "texture": {
+          "gain_mean": -0.007002801120448154,
+          "seeds_better": 1,
+          "improves": false
+        }
+      },
+      "n_weak_improved": 0,
+      "dx_drop": 0.007309941520467933,
+      "success": false
+    },
+    "V4": {
+      "variant": "V4",
+      "concepts": {
+        "subtlety": {
+          "gain_mean": 0.016760037348272805,
+          "seeds_better": 2,
+          "improves": false
+        },
+        "calcification": {
+          "gain_mean": -0.0027100271002709064,
+          "seeds_better": 1,
+          "improves": false
+        },
+        "sphericity": {
+          "gain_mean": 0.0014206805628168007,
+          "seeds_better": 1,
+          "improves": false
+        },
+        "margin": {
+          "gain_mean": -0.0670635955381717,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "lobulation": {
+          "gain_mean": -0.027462507032962824,
+          "seeds_better": 0,
+          "improves": false
+        },
+        "spiculation": {
+          "gain_mean": -0.04388422035480877,
+          "seeds_better": 1,
+          "improves": false
+        },
+        "texture": {
+          "gain_mean": -0.10084033613445365,
+          "seeds_better": 0,
+          "improves": false
+        }
+      },
+      "n_weak_improved": 0,
+      "dx_drop": 0.018274853801169555,
+      "success": false
+    },
+    "V5": null
+  },
+  "skipped_or_missing": [
+    "V5"
+  ],
+  "combo": [],
+  "combo_rule": "every variant passing the overall rule (not chosen by looking at results)"
+}

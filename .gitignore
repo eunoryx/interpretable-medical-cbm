@@ -1,0 +1,74 @@
+# ---- Data, model weights and caches: never committed --------------------------------
+data/
+checkpoints/
+features/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.h5
+*.zip
+*.tar
+*.gz
+*.dcm
+*.nii
+*.nii.gz
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.xlsx
+*.sqlite
+
+# ---- Python / editor / run junk ------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tmp
+*.pid
+*.lock
+*.log
+.vscode/
+.idea/
+configs/paths.env
+
+# ---- results/: only small summaries are public ---------------------------------------
+# Everything under results/ is ignored, then reports and small summary tables are allowed back.
+# Per-image or per-case tables, unit-level dumps, image grids, logs and checkpoints stay local.
+results/**
+!results/**/
+!results/**/*.md
+!results/final_test/scores_test.csv
+!results/final_test/info_test.json
+!results/final_test/freeze.json
+!results/final_test/test_masks.json
+!results/final_test/TEST_READ.log
+!results/final_test_dryrun_val/*.csv
+!results/final_test_dryrun_val/*.json
+!results/**/summary*.csv
+!results/**/comparison_val.csv
+!results/**/per_seed.csv
+!results/**/per_audit.csv
+!results/**/A_summary.csv
+!results/**/decision.json
+!results/**/chosen_lambda.json
+!results/**/true_concept_reference.json
+!results/cbm/runs.csv
+!results/classifier/tune_sweep.csv
+# contain local absolute paths; redacted copies are in docs/
+results/failures.md
+results/lidc/plant/DEVIATIONS.md
+# exploratory side studies (not in the report; code in archive/side_studies/)
+results/biomedclip/
+results/nevmel/
+results/cbm/improve/
+results/units/cbm_improve_*/
+results/attribution/*cw10*
+results/breast/units/_sanity_12ep/
+results/breast/runs/_sanity_12ep/
+results/lidc/plant/report.md

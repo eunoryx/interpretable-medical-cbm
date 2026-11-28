@@ -1,0 +1,15 @@
+target,head,head_kind,val_bal_acc,chance
+study1_probe_seed1,pigment_network,probe,0.5155411255411255,0.3333333333333333
+study1_probe_seed1,streaks,probe,0.5287456445993032,0.3333333333333333
+study1_probe_seed1,pigmentation,probe,0.36337839791787163,0.25
+study1_probe_seed1,regression_structures,probe,0.3128162955465587,0.25
+study1_probe_seed1,dots_and_globules,probe,0.5362055933484505,0.3333333333333333
+study1_probe_seed1,blue_whitish_veil,probe,0.6343810578787039,0.5
+study1_probe_seed1,vascular_structures,probe,0.1605316973415133,0.125
+study1_probe_seed2,pigment_network,probe,0.5782972582972583,0.3333333333333333
+study1_probe_seed2,streaks,probe,0.5301974448315913,0.3333333333333333
+study1_probe_seed2,pigmentation,probe,0.4200254241372662,0.25
+study1_probe_seed2,regression_structures,probe,0.32901062753036436,0.25
+study1_probe_seed2,dots_and_globules,probe,0.5331065759637189,0.3333333333333333
+study1_probe_seed2,blue_whitish_veil,probe,0.7308917197452229,0.5
+study1_probe_seed2,vascular_structures,probe,0.19929064417177914,0.125

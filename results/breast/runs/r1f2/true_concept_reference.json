@@ -1,0 +1,9 @@
+{
+  "repeat": 1,
+  "fold": 2,
+  "dx_bal_acc": 0.96,
+  "dx_auc": 0.955,
+  "recall_benign": 0.92,
+  "recall_malignant": 1.0,
+  "train_bal_acc": 0.8429705215419501
+}

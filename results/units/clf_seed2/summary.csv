@@ -1,0 +1,3 @@
+run,set,labels_used_train,units_alive,max_train_auc,n_train_auc>=0.7,n_val_auc>=0.7 (holds up),max_val_auc,ctrl_max_train_auc_mean,ctrl_max_train_auc_p95,ctrl_max_train_auc_max,ctrl_n_train>=0.7_mean,ctrl_n_holds_up_mean,ctrl_n_holds_up_p95,ctrl_n_holds_up_max,ctrl_max_val_auc_p95
+"Study 1 classifier seed 2, train+aug30+HAM10000",full,23,512,0.8576475477971738,38,5,0.7449459983384105,0.741418113258211,0.7896716541978387,0.8740648379052369,4.115,0.155,1.0,2,0.7316093117408907
+"Study 1 classifier seed 2, train+aug30+HAM10000",grouped,7,512,0.706170772542454,2,3,0.7449459983384105,0.6088684047480978,0.6285728320670684,0.6458061948183529,0.0,0.0,0.0,0,0.6635746722001684
