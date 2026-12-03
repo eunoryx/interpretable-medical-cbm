@@ -72,3 +72,7 @@ results/attribution/*cw10*
 results/breast/units/_sanity_12ep/
 results/breast/runs/_sanity_12ep/
 results/lidc/plant/report.md
+
+# interactive demo (python export_demo.py); demo_export/ is the raw export, demo_site/ is what is published
+demo_export/
+!demo_site/*.png
